@@ -1,0 +1,378 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ====== General Styles ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background-color: #f0f0ff;
+    color: #333;
+    padding: 20px;
+}
+
+/* ====== Navigation ====== */
+nav {
+    background-color: #333;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00aaff;
+}
+
+/* ====== Header ====== */
+header {
+    text-align: center;
+    padding: 50px 0;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* ====== Sections ====== */
+section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgb(193, 227, 238);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section ul {
+    list-style: square inside;
+}
+
+section p {
+    text-align: center;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* ====== Skills Styling ====== */
+#skills ul li {
+    display: inline-block;
+    background-color: #00aaff;
+    color: white;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#skills ul li:hover {
+    background-color: #0077aa;
+    transform: scale(1.1);
+}
+
+/* ====== Projects Cards Styling ====== */
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #f0f0f0;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+    color: #00aaff;
+}
+
+.project-card p {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.project-card a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #00aaff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.project-card a:hover {
+    background-color: #0077aa;
+    transform: scale(1.05);
+}
+
+/* Dark mode adjustments */
+body.dark-mode .project-card {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+}
+
+body.dark-mode .project-card a {
+    background-color: #0077aa;
+}
+
+body.dark-mode .project-card a:hover {
+    background-color: #00aaff;
+}
+
+
+#contact a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #00aaff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#contact a:hover {
+    background-color: #0077aa;
+    transform: scale(1.05);
+}
+
+/* ====== Profile Image ====== */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+    object-fit: cover;
+    border: 3px solid #00aaff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ====== Theme Toggle Button ====== */
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    z-index: 1000;
+}
+
+#theme-toggle:hover {
+    background-color: #0077aa;
+    transform: scale(1.05);
+}
+
+/* ====== Dark Mode ====== */
+body.dark-mode {
+    background-color: #121212;
+    color: #f0f0f0;
+}
+
+body.dark-mode header,
+body.dark-mode section,
+body.dark-mode nav {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+body.dark-mode nav ul li a {
+    color: #f0f0f0;
+}
+
+body.dark-mode #skills ul li {
+    background-color: #0077aa;
+}
+
+body.dark-mode #skills ul li:hover {
+    background-color: #00aaff;
+}
+
+body.dark-mode #projects ul li {
+    background-color: #2a2a2a;
+    border-left-color: #00aaff;
+}
+
+body.dark-mode #contact a {
+    background-color: #0077aa;
+}
+
+body.dark-mode #contact a:hover {
+    background-color: #00aaff;
+}
+
+/* ====== Scroll Animations ====== */
+section {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ====== Resume Button ====== */
+.resume-btn {
+    display: inline-block;
+    background-color: #00aaff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.resume-btn:hover {
+    background-color: #0077aa;
+    transform: scale(1.05);
+}
+
+/* Dark mode adjustments */
+body.dark-mode .resume-btn {
+    background-color: #0077aa;
+}
+
+body.dark-mode .resume-btn:hover {
+    background-color: #00aaff;
+}
+
+/* ====== MOBILE RESPONSIVE DESIGN ====== */
+@media (max-width: 768px) {
+
+    /* Body */
+    body {
+        padding: 10px;
+    }
+
+    /* Header */
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+
+    /* Navigation */
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 8px 0;
+    }
+
+    /* Sections */
+    section {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    /* Projects section */
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* Skills */
+    #skills ul li {
+        padding: 6px 12px;
+        margin: 4px;
+        font-size: 0.9rem;
+    }
+
+    /* Buttons */
+    .resume-btn,
+    #contact a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    #theme-toggle {
+        right: 10px;
+        top: 10px;
+        padding: 8px 12px;
+    }
+}
+
+
